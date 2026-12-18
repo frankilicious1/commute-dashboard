@@ -1,0 +1,10 @@
+{
+  "description": "Helps Pomona College faculty and staff discover transit, carpool, walking, and biking options, with engaging incentives that make driving less appealing.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
