@@ -6,12 +6,6 @@ A dashboard that helps Pomona College faculty and staff find ways to get to camp
 
 DS 190 capstone project by Frank Wiercigroch, with the Pomona College Sustainability Office.
 
-## Data
-
-- **Commute patterns:** Pomona's FY26 commute survey, shown only as area-level summaries. Areas appear only if they have 10+ respondents; percentages are rounded to the nearest 10%. No individual survey responses are in this repository.
-- **Transit routes** (`app/area_transit.csv`): direct, no-transfer routes from each area to campus, built from the public Foothill Transit and Metrolink GTFS schedules. Times are approximate.
-- **Goals and emissions shares:** Pomona College 2026 Sustainability Annual Report.
-
 ## Run it locally
 
 ```bash
